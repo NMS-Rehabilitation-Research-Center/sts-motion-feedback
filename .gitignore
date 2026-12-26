@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+*.avi
+*.mp4
+Participants.csv
+Trials.csv
+Frames.csv
+Events.csv
+Sessions.csv
+Training_Log.csv
+Protocol_Settings.json
